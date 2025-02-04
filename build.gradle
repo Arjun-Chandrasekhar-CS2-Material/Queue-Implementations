@@ -20,7 +20,7 @@ test {
 
 jar {
     manifest {
-        attributes 'Main-Class': 'XXX.XXX'
+        attributes 'Main-Class': 'queue.LinkedQueueMain'
     }
     archiveFileName="CS2Lab-Queues.jar"
 }
